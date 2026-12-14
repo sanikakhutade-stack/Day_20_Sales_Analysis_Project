@@ -1,0 +1,12 @@
+﻿Order_ID,Order_Date,Product,Category,Region,Quantity,Sales,Profit
+O001,01-01-2026,Laptop,Electronics,West,2,50000,10000
+O002,05-01-2026,Shirt,Clothing,North,3,3000,600
+O003,10-01-2026,Chair,Furniture,South,2,8000,1600
+O004,15-02-2026,Mobile,Electronics,East,1,25000,5000
+O005,20-02-2026,Shoes,Clothing,West,2,4000,800
+O006,05-03-2026,Table,Furniture,North,1,10000,2000
+O007,12-03-2026,Headphones,Electronics,East,3,6000,1200
+O008,18-04-2026,Dress,Clothing,South,2,5000,1000
+O009,22-04-2026,Sofa,Furniture,West,1,30000,6000
+O010,28-05-2026,Watch,Accessories,North,2,7000,1400
+10,,,,,,,
